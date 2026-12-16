@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papa Bears flyer</title>
+<style>
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #14213d; background: #ddd; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.sheet { width: 8.5in; height: 11in; margin: 0 auto; background: #fff; display: flex; flex-direction: column; overflow: hidden; }
+.top { background: #002557; color: #fff; padding: .45in .5in .35in; display: flex; gap: .3in; align-items: center; }
+.top img { width: 1.5in; height: 1.5in; border-radius: 50%; flex: none; }
+.top h1 { font-size: 40pt; line-height: 1.02; margin: 0; font-weight: 900; }
+.top h1 span { color: #ff721c; }
+.top p { margin: 8pt 0 0; font-size: 13pt; color: #c9d4ea; }
+.photo { height: 3.6in; background: url(assets/photos/team-flag.jpg) center 55% / cover; }
+.body { flex: 1; padding: .35in .5in; display: grid; grid-template-columns: 1fr 2.4in; gap: .35in; }
+h2 { font-size: 18pt; margin: 0 0 8pt; color: #002557; }
+ul { margin: 0 0 14pt; padding-left: 18pt; font-size: 12.5pt; line-height: 1.45; }
+ol { margin: 0; padding-left: 18pt; font-size: 11.5pt; line-height: 1.45; }
+.qr { background: #ff721c; color: #fff; border-radius: 16pt; padding: 16pt; text-align: center; align-self: start; }
+.qr img { width: 100%; background: #fff; border-radius: 8pt; padding: 6pt; display: block; }
+.qr strong { display: block; font-size: 16pt; margin-top: 10pt; }
+.qr span { font-size: 10.5pt; }
+.foot { background: #fff8f1; padding: .2in .5in; font-size: 10.5pt; display: flex; justify-content: space-between; color: #5a6478; }
+.foot strong { color: #002557; }
+.print { position: fixed; top: 12px; right: 12px; padding: 10px 18px; border-radius: 999px; border: 0; background: #ff721c; color: #fff; font-weight: 700; cursor: pointer; }
+@media print { body { background: #fff; } .print { display: none; } .sheet { margin: 0; } }
+</style>
+</head>
+<body>
+<button class="print" onclick="window.print()">Print flyer</button>
+<div class="sheet">
+  <div class="top">
+    <img src="assets/papa-bears-logo-orange.svg" alt="Papa Bears logo">
+    <div>
+      <h1>Show up. Help out.<br><span>Be a Papa Bear.</span></h1>
+      <p>Dads &amp; father figures of H. Clarke Powers Elementary &middot; Est. 2022</p>
+    </div>
+  </div>
+  <div class="photo" role="img" aria-label="Papa Bears in orange shirts with the Papa Bears flag"></div>
+  <div class="body">
+    <div>
+      <h2>Two hours. One more trusted adult on campus.</h2>
+      <ul>
+        <li>Help cover lunch &amp; recess, usually Fridays 11 AM&ndash;1 PM</li>
+        <li>Lend a hand at the Jog-a-thon, Manda Run, Dad&rsquo;s Day and the Santa Parade</li>
+        <li>Dads, stepdads, grandpas, uncles: all welcome, no experience needed</li>
+        <li>Last year: 15 Papa Bears, 77 visits, 47 school days covered</li>
+      </ul>
+      <h2>How to join</h2>
+      <ol>
+        <li>Scan the code to join our GroupMe</li>
+        <li>Complete the LUSD Volunteer/Chaperone packet (Informed K12) and mandated reporter training</li>
+        <li>Get Live Scan fingerprinting (allow 5&ndash;7 days)</li>
+        <li>Pick your days and show up!</li>
+      </ol>
+    </div>
+    <div class="qr">
+      <img src="assets/qr-groupme.svg" alt="QR code to join the Papa Bears GroupMe">
+      <strong>Scan to join</strong>
+      <span>the Papa Bears GroupMe</span>
+    </div>
+  </div>
+  <div class="foot">
+    <span><strong>H. Clarke Powers Elementary</strong> &middot; 3296 Humphrey Rd., Loomis</span>
+    <span>Front office: (916) 652-2635</span>
+  </div>
+</div>
+</body>
+</html>
