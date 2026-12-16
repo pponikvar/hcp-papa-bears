@@ -15,15 +15,17 @@ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-se
 .top h1 { font-size: 40pt; line-height: 1.02; margin: 0; font-weight: 900; }
 .top h1 span { color: #ff721c; }
 .top p { margin: 8pt 0 0; font-size: 13pt; color: #c9d4ea; }
-.photo { height: 3.6in; background: url(assets/photos/team-flag.jpg) center 55% / cover; }
-.body { flex: 1; padding: .35in .5in; display: grid; grid-template-columns: 1fr 2.4in; gap: .35in; }
+.photo { flex: none; height: 2.9in; background: url(assets/photos/team-flag.jpg) center 28% / cover; }
+.body { flex: 1; padding: .28in .5in; display: grid; grid-template-columns: 1fr 2.4in; gap: .35in; }
 h2 { font-size: 18pt; margin: 0 0 8pt; color: #002557; }
 ul { margin: 0 0 14pt; padding-left: 18pt; font-size: 12.5pt; line-height: 1.45; }
 ol { margin: 0; padding-left: 18pt; font-size: 11.5pt; line-height: 1.45; }
-.qr { background: #ff721c; color: #fff; border-radius: 16pt; padding: 16pt; text-align: center; align-self: start; }
-.qr img { width: 100%; background: #fff; border-radius: 8pt; padding: 6pt; display: block; }
-.qr strong { display: block; font-size: 16pt; margin-top: 10pt; }
-.qr span { font-size: 10.5pt; }
+.qrs { display: flex; flex-direction: column; gap: 12pt; align-self: start; }
+.qr { background: #ff721c; color: #fff; border-radius: 16pt; padding: 12pt 20pt; text-align: center; }
+.qr-site { background: #002557; }
+.qr img { width: 1.45in; margin: 0 auto; background: #fff; border-radius: 8pt; padding: 6pt; display: block; }
+.qr strong { display: block; font-size: 14pt; margin-top: 6pt; }
+.qr span { font-size: 9pt; word-break: break-all; }
 .foot { background: #fff8f1; padding: .2in .5in; font-size: 10.5pt; display: flex; justify-content: space-between; color: #5a6478; }
 .foot strong { color: #002557; }
 .print { position: fixed; top: 12px; right: 12px; padding: 10px 18px; border-radius: 999px; border: 0; background: #ff721c; color: #fff; font-weight: 700; cursor: pointer; }
@@ -52,16 +54,23 @@ ol { margin: 0; padding-left: 18pt; font-size: 11.5pt; line-height: 1.45; }
       </ul>
       <h2>How to join</h2>
       <ol>
-        <li>Scan the code to join our GroupMe</li>
+        <li>Scan the orange code to join our GroupMe</li>
         <li>Complete the LUSD Volunteer/Chaperone packet (Informed K12) and mandated reporter training</li>
         <li>Get Live Scan fingerprinting (allow 5&ndash;7 days)</li>
         <li>Pick your days and show up!</li>
       </ol>
     </div>
-    <div class="qr">
-      <img src="assets/qr-groupme.svg" alt="QR code to join the Papa Bears GroupMe">
-      <strong>Scan to join</strong>
-      <span>the Papa Bears GroupMe</span>
+    <div class="qrs">
+      <div class="qr">
+        <img src="assets/qr-groupme.svg" alt="QR code to join the Papa Bears GroupMe">
+        <strong>Scan to join</strong>
+        <span>the Papa Bears GroupMe</span>
+      </div>
+      <div class="qr qr-site">
+        <img src="assets/qr-site.svg" alt="QR code for the Papa Bears website">
+        <strong>Learn more</strong>
+        <span>the Papa Bears website</span>
+      </div>
     </div>
   </div>
   <div class="foot">
