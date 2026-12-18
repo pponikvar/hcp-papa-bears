@@ -183,3 +183,17 @@ details p { color: var(--muted); margin: 12px 0 0; }
 .news ul { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .news a { display: inline-block; padding: 8px 14px; border-radius: 999px; background: #fff; border: 1.5px solid var(--navy); color: var(--navy); font-weight: 700; text-decoration: none; }
 .news a:hover { background: var(--navy); color: #fff; }
+
+/* Year-over-year bars */
+.month { position: relative; display: flex; align-items: flex-end; gap: 3px; height: 100%; }
+.month .bar { flex: 1; }
+.bar.prev { background: rgba(201, 212, 234, .35); }
+.bar.prev .val { color: #c9d4ea; font-weight: 600; font-size: .75rem; }
+.month .m { position: absolute; bottom: -26px; left: 0; right: 0; text-align: center; font-size: .8rem; color: #c9d4ea; }
+.legend { display: flex; align-items: center; gap: 8px; font-size: .85rem; color: #c9d4ea; margin: 0 0 34px; }
+.legend .k { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
+.legend .k-now { background: var(--orange); }
+.legend .k-prev { background: rgba(201, 212, 234, .35); margin-left: 12px; }
+@media (max-width: 860px) { .month { gap: 1px; } .bar.prev .val { font-size: .6rem; } }
+.bar-gap { flex: 1; }
+@media (max-width: 860px) { .month .m { font-size: .62rem; } }
