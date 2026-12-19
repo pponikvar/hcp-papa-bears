@@ -19,3 +19,4 @@ It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `asse
 - A **visit** is one Papa Bear on one day. A sign-in and sign-out the same day count once, and so does a day with only one of the two. Name spellings are merged (e.g. Nate/Nathan).
 - **Hours** use the real sign-in and sign-out times. Visits missing one use the median visit length.
 - 2026–27 through 12/16: 151 log rows, 90 visits (61 with both, 26 sign-in only, 3 sign-out only), 128 hours.
+- 2024–25 full year, counted the same way: 15 Papa Bears, 77 visits (44 with both, 28 sign-in only, 5 sign-out only), 47 days, 130 hours. Excluded: non-Papa-Bear visitors and a classroom volunteer.
