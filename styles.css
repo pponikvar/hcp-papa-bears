@@ -202,3 +202,4 @@ details p { color: var(--muted); margin: 12px 0 0; }
 .recap { margin: 24px 0 32px; }
 .recap figure:not(.g-wide) img { object-position: center 30%; }
 .recap .g-wide img { object-position: center 55%; }
+.recap .g-group img { aspect-ratio: auto; height: auto; }
