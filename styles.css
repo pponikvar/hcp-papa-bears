@@ -197,3 +197,8 @@ details p { color: var(--muted); margin: 12px 0 0; }
 @media (max-width: 860px) { .month { gap: 1px; } .bar.prev .val { font-size: .6rem; } }
 .bar-gap { flex: 1; }
 @media (max-width: 860px) { .month .m { font-size: .62rem; } }
+
+/* Parade recap */
+.recap { margin: 24px 0 32px; }
+.recap figure:not(.g-wide) img { object-position: center 30%; }
+.recap .g-wide img { object-position: center 55%; }

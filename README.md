@@ -5,7 +5,7 @@ The website for the Papa Bears, the dads' and father-figures' volunteer group at
 It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `assets/`. GitHub Pages serves the `main` branch, so a change goes live a minute or two after it's pushed.
 
 ## Keep it current
-- **Coming up** (`#events` in `index.html`): after the Santa Parade on 12/19, replace the parade card with a recap and photos.
+- **Events** (`#events` in `index.html`): the 2026 Santa Parade recap with photos (`assets/photos/parade-*.jpg`). Before next December, swap it for a "Coming up" card for the next parade.
 - **In the news**: add new stories to the list under the parade card.
 - **Impact numbers**: these come from the school's Papa Bears campus activity log. See "How the impact numbers are counted" below.
 - **Year calendar**: the months are based on past years. Update them as dates are set.
