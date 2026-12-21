@@ -309,12 +309,13 @@ h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
 /* Thank-you wall */
 .thanks { margin: 28px 0 8px; }
 .thanks h3 { color: var(--navy); font-size: 1.5rem; margin-bottom: 4px; }
-.thanks ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.thanks ul { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 16px; }
+.thanks li { flex: 1 1 300px; }
 .thanks li { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 4px; }
 .thanks li strong { font-size: 1.05rem; }
 .thanks li span:last-child { color: #c9d4ea; font-size: .95rem; }
 .thanks-icon { color: var(--orange); font-size: 1.3rem; }
-@media (max-width: 860px) { .thanks ul { grid-template-columns: minmax(0, 1fr); } }
+
 
 /* Meet cards with photos */
 .bear-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
