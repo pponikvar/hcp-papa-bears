@@ -30,3 +30,15 @@ To connect it, set two attributes on `<section id="meet">` in `index.html`:
 - `data-csv`: the response sheet's "Publish to web" CSV link
 
 Column titles are matched by keyword: name, grade, since, favorite/help, about, fun, approved. Until `data-form` is set, the section shows "Intro form coming soon."
+
+Add a **Photo** question to the form if you want pictures on the cards. The answer can be any image link, or a Google Drive link to a photo shared as "Anyone with the link". Cards without a photo show initials.
+
+## Everyday edits
+
+- **Next-shift banner:** the orange bar at the very top is the `<div class="ribbon">` near the top of `index.html`. Change its text, or delete the whole block to hide it.
+- **Photos:** pages use the `.webp` files in `assets/photos/`, plus an `-800.webp` copy for phones. Keep the `.jpg` originals; the flyer uses `team-flag.jpg`.
+- **Parade video:** `assets/video/parade-truck.mp4` and `.webm` are a 9-second silent clip, with `parade-truck.jpg` as the still shown before it plays.
+- **Share preview:** `assets/og-image.jpg` (1200×630) is the picture shown when the link is texted or posted.
+- **Motion:** `site.js` adds the scroll fade-ins, count-up numbers, growing chart bars, menu highlight and photo viewer. All of it turns off for visitors whose device asks for reduced motion, and the page still works without JavaScript.
+
+The headline font is Bricolage Grotesque (SIL Open Font License), self-hosted in `assets/fonts/`.

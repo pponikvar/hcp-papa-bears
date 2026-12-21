@@ -32,7 +32,7 @@
   // Columns are found by keywords in the form's question titles.
   var KEYS = {
     name: ['name'], grades: ['grade'], since: ['since', 'year'],
-    help: ['favorite', 'help'], about: ['about'], fun: ['fun'], approved: ['approved']
+    help: ['favorite', 'help'], about: ['about'], fun: ['fun'], photo: ['photo'], approved: ['approved']
   };
   function colIndex(head, words) {
     for (var i = 0; i < head.length; i++) {
@@ -51,6 +51,14 @@
     return name.split(/\s+/).filter(Boolean).slice(0, 2).map(function (w) { return w[0]; }).join('').toUpperCase();
   }
 
+  // A photo can be any image link, or a Google Drive link shared as "Anyone with the link".
+  function photoUrl(v) {
+    if (!v) return '';
+    var m = v.match(/(?:id=|\/d\/)([\w-]{20,})/);
+    if (m) return 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w400';
+    return /^https:\/\//.test(v) ? v : '';
+  }
+
   function render(rows) {
     if (rows.length < 2) return;
     var head = rows[0], idx = {};
@@ -63,7 +71,14 @@
       if (!name || !/^y/i.test(get(r, 'approved'))) return;
       var card = el('article', 'bear');
       var top = el('div', 'bear-top');
-      top.appendChild(el('span', 'bear-avatar', initials(name)));
+      var av = el('span', 'bear-avatar', initials(name));
+      var src = photoUrl(get(r, 'photo'));
+      if (src) {
+        var img = new Image();
+        img.alt = ''; img.loading = 'lazy'; img.src = src;
+        img.onload = function () { av.textContent = ''; av.appendChild(img); av.classList.add('has-photo'); };
+      }
+      top.appendChild(av);
       var who = el('div');
       who.appendChild(el('h3', null, name));
       var meta = [];
