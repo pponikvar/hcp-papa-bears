@@ -203,3 +203,24 @@ details p { color: var(--muted); margin: 12px 0 0; }
 .recap figure:not(.g-wide) img { object-position: center 30%; }
 .recap .g-wide img { object-position: center 55%; }
 .recap .g-group img { aspect-ratio: auto; height: auto; }
+
+/* Meet the Papa Bears */
+.bears { display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0 28px; }
+.has-bears .bears { display: grid; }
+.bear { background: #fff; border: 1px solid #e8ebf2; border-radius: var(--radius); padding: 22px; box-shadow: 0 4px 18px rgba(0,37,87,.06); }
+.bear-top { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+.bear-avatar { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--orange); color: #fff; font-weight: 800; display: grid; place-items: center; font-size: 1.1rem; }
+.bear h3 { margin: 0; color: var(--navy); font-size: 1.1rem; }
+.bear-meta { margin: 2px 0 0; color: var(--muted); font-size: .85rem; }
+.bear p { margin: 0 0 8px; color: var(--ink); }
+.bear .bear-line { color: var(--muted); font-size: .95rem; }
+.bear-line strong { color: var(--navy); }
+.meet-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--cream); border-left: 5px solid var(--orange); border-radius: var(--radius); padding: 24px 28px; margin-top: 24px; }
+.meet-cta h3 { margin: 0 0 6px; color: var(--navy); }
+.meet-cta p { margin: 0; color: var(--muted); max-width: 40em; }
+@media (max-width: 860px) {
+  .bears { grid-template-columns: minmax(0, 1fr); }
+  .meet-cta { flex-direction: column; align-items: flex-start; }
+}
+.meet-soon { flex: none; font-weight: 700; color: var(--navy); background: #fff; border: 2px dashed var(--orange-soft); border-radius: 999px; padding: 10px 18px; }
+[hidden] { display: none !important; }

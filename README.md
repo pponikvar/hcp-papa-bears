@@ -20,3 +20,13 @@ It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `asse
 - **Hours** use the real sign-in and sign-out times. Visits missing one use the median visit length.
 - 2026–27 through 12/16: 151 log rows, 90 visits (61 with both, 26 sign-in only, 3 sign-out only), 128 hours.
 - 2024–25 full year, counted the same way: 15 Papa Bears, 77 visits (44 with both, 28 sign-in only, 5 sign-out only), 47 days, 130 hours. Excluded: non-Papa-Bear visitors and a classroom volunteer.
+
+## Meet the Papa Bears
+
+The `#meet` section shows intros that Papa Bears submit through a Google Form. `meet.js` reads the form's response sheet, published as CSV, and shows only rows whose **Approved** column says `yes`.
+
+To connect it, set two attributes on `<section id="meet">` in `index.html`:
+- `data-form`: the Google Form's share link (the "Add your intro" button)
+- `data-csv`: the response sheet's "Publish to web" CSV link
+
+Column titles are matched by keyword: name, grade, since, favorite/help, about, fun, approved. Until `data-form` is set, the section shows "Intro form coming soon."
