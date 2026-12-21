@@ -2,7 +2,7 @@
 
 The website for the Papa Bears, the dads' and father-figures' volunteer group at H. Clarke Powers Elementary in Loomis, CA.
 
-It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `assets/`. GitHub Pages serves the `main` branch, so a change goes live a minute or two after it's pushed.
+It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `assets/`. GitHub Pages serves the `main` branch at https://hcppapabears.org, so a change goes live a minute or two after it's pushed. The `CNAME` file holds the domain; don't delete it.
 
 ## Keep it current
 - **Events** (`#events` in `index.html`): the 2026 Santa Parade recap with photos (`assets/photos/parade-*.jpg`). Before next December, swap it for a "Coming up" card for the next parade.
@@ -13,7 +13,7 @@ It's plain HTML and CSS with no build step: `index.html`, `styles.css` and `asse
 - **Photos**: only use photos the school has approved, and none with students' faces close up.
 
 ## Flyer
-`flyer.html` is a one-page, letter-size flyer. Open it in a browser and print it. `papa-bears-flyer.pdf` is the same flyer as a ready-made PDF. The QR code on it opens the Papa Bears GroupMe.
+`flyer.html` is a one-page, letter-size flyer. Open it in a browser and print it. `papa-bears-flyer.pdf` is the same flyer as a ready-made PDF. The orange QR code opens the Papa Bears GroupMe; the navy one opens hcppapabears.org.
 
 ## How the impact numbers are counted
 - A **visit** is one Papa Bear on one day. A sign-in and sign-out the same day count once, and so does a day with only one of the two. Name spellings are merged (e.g. Nate/Nathan).
